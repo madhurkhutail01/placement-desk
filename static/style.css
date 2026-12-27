@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fa;color:#192841;font:16px Arial,sans-serif}
+header,section,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{background:white;border-bottom:1px solid #dde3ec;padding:18px max(5%,(100% - 980px)/2);font-size:20px}
+i{display:inline-grid;place-items:center;background:#e7edff;color:#335bd6;font:bold 19px Arial;width:42px;height:42px;border-radius:13px}
+header i,button,[aria-pressed=true]{background:#3058d0;color:white}
+header i{margin-right:7px}
+small{font-size:12px;color:#3058d0;font-weight:bold;letter-spacing:1px}
+header small{color:#087662;letter-spacing:0}
+main{width:min(90%,980px);margin:44px auto}
+h1{margin:7px 0;font-size:36px;letter-spacing:-1px}
+aside{display:grid;grid-template-columns:repeat(4,1fr);background:#16294c;color:#cad8f5;padding:26px 0;border-radius:18px;margin:24px 0 32px;font-size:14px}
+aside div{padding:0 24px;border-left:1px solid #33486d}
+aside div:first-child{border:0}
+strong{display:block;color:white;font-size:32px;margin-top:9px}
+#pending,.urgent{color:#ffc998}
+#offers{color:#72e6c9}
+input,textarea,select,button{border:1px solid #d6deeb;border-radius:10px;font:inherit;padding:12px 16px;color:inherit;background:white;min-width:0}
+button{font-weight:bold;cursor:pointer;background:#3058d0;color:white;border-color:transparent}
+button:hover{filter:brightness(.94)}
+.light{background:white;color:#284370;border-color:#d6deeb}
+.light[aria-pressed=true]{background:#284370;color:white}
+nav input,#remove{margin-right:auto}
+nav input{width:45%}
+article{display:grid;grid-template-columns:auto 1fr 17% 17% auto;gap:16px;align-items:center;background:white;border:1px solid #e2e7ef;border-radius:14px;padding:18px;margin:10px 0;overflow-wrap:anywhere}
+p,time{color:#57667c;font-size:14px;margin:5px 0 0}
+span{background:#edf2ff;color:#3154aa;padding:7px 12px;border-radius:30px;font:bold 13px Arial;justify-self:start}
+.Assessment{background:#fff3d7;color:#805500}
+.Interview{background:#f4ebff;color:#7444af}
+.Offer{background:#d9f8ef;color:#06735c}
+.Rejected{background:#eee;color:#555}
+#remove,#error,#message,time.urgent{color:#ae4125}
+#remove{background:white}
+dialog{width:min(94%,450px);border:none;border-radius:18px;padding:26px;color:inherit}
+dialog::backdrop{background:#10234477}
+label{display:block;font-size:14px;margin:14px 0}
+label>*{display:block;width:100%;margin-top:6px;font-size:16px}
+@media(max-width:680px){
+main{margin:24px auto}header small{display:none}h1{font-size:25px}
+button,select{font-size:14px;padding:11px}
+aside{grid-template-columns:1fr 1fr;row-gap:22px;font-size:13px}
+aside div{padding:0 13px}nav{flex-wrap:wrap}nav input{width:100%}
+article{grid-template-columns:1fr auto;gap:10px}article i{display:none}
+article button{grid-area:2/2}article span{justify-self:end}
+}
