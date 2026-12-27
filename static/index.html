@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Placement Desk</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,">
+<header><b><i>↗</i> Placement Desk</b><small>● &nbsp; Local workspace</small></header>
+<main>
+<section><div><small>PLACEMENT SEASON</small><h1>My applications</h1></div><button id="add">＋ New application</button></section>
+<aside><div>Total applications<strong id="total"></strong></div><div>Due today or earlier<strong id="pending"></strong></div><div>At interview<strong id="interviews"></strong></div><div>Offers<strong id="offers"></strong></div></aside>
+<nav><input id="search" type="search" aria-label="Search" placeholder="Search company or role"><select id="filter" aria-label="Filter by stage"><option value="">All stages</option></select><button class="light" id="dueOnly" aria-pressed="false">Due now</button></nav>
+<p id="message" role="alert"></p><div id="list"></div>
+</main>
+<dialog><form><h2></h2>
+<label>Company<input name="company" maxlength="70" required></label>
+<label>Role<input name="role" maxlength="80" required></label>
+<label>Stage<select name="stage"></select></label>
+<label>Next action date (optional)<input name="due" type="date"></label>
+<label>Notes<textarea name="notes" maxlength="500" rows="3"></textarea></label>
+<p role="alert" id="error"></p>
+<section><button type="button" id="remove">Delete</button><button type="button" class="light" id="cancel">Cancel</button><button id="save">Save</button></section>
+</form></dialog>
+<script src="/desk.js"></script></html>
